@@ -1,3 +1,7 @@
 {
-  "gitignore": true
+  "ignores": [
+    "node_modules",
+    ".git",
+    "tmp"
+  ]
 }

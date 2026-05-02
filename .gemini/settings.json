@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "AfterTool": [
+      {
+        "matcher": "write_file|replace",
+        "hooks": [
+          {
+            "name": "lint-markdown",
+            "type": "command",
+            "command": "$GEMINI_PROJECT_DIR/.gemini/hooks/lint-md.sh",
+            "description": "Runs lint:fix on modified markdown files"
+          }
+        ]
+      }
+    ]
+  }
+}

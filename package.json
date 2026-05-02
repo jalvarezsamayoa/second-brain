@@ -20,5 +20,8 @@
   "bugs": {
     "url": "https://github.com/jalvarezsamayoa/second-brain/issues"
   },
-  "homepage": "https://github.com/jalvarezsamayoa/second-brain#readme"
+  "homepage": "https://github.com/jalvarezsamayoa/second-brain#readme",
+  "devDependencies": {
+    "markdownlint-cli2": "^0.22.1"
+  }
 }

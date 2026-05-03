@@ -3,7 +3,7 @@
 # Extension name from package.json
 EXTENSION_NAME = second-brain
 
-.PHONY: help setup lint lint-fix link unlink reload
+.PHONY: help setup lint lint-fix link unlink reload status
 
 ## help: Show this help message
 help:
@@ -26,7 +26,7 @@ lint-fix:
 
 ## link: Link this repository as a Gemini extension for development
 link:
-	gemini extensions link .
+	gemini extensions link --consent .
 
 ## unlink: Unlink the Gemini extension
 unlink:
@@ -36,3 +36,11 @@ unlink:
 reload:
 	-$(MAKE) unlink
 	$(MAKE) link
+
+## status: Check if the extension is installed
+status:
+	@if [ -d ~/.gemini/extensions/$(EXTENSION_NAME) ]; then \
+		echo "Extension '$(EXTENSION_NAME)' is installed."; \
+	else \
+		echo "Extension '$(EXTENSION_NAME)' is NOT installed."; \
+	fi

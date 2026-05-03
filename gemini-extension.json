@@ -1,0 +1,6 @@
+{
+  "name": "second-brain",
+  "version": "1.0.0",
+  "description": "Agent skills implementing Tiago Forte's Second Brain strategy.",
+  "contextFileName": "GEMINI.md"
+}

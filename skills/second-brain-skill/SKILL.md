@@ -1,3 +1,7 @@
+---
+name: second-brain-skill
+description: Provides comprehensive guidance on BASB methodology (CODE/PARA) and manages the initialization and capture workflows.
+---
 # second-brain-skill
 
 Provides guidance on Tiago Forte's Second Brain methodology (CODE/PARA).

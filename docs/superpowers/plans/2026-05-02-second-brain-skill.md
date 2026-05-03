@@ -10,7 +10,7 @@
 
 ---
 
-### Task 1: Skill Definition Scaffolding
+## Task 1: Skill Definition Scaffolding
 
 **Files:**
 
@@ -32,7 +32,7 @@ git commit -m "chore: scaffold second-brain-skill directory" --trailer "ai.autho
 
 ---
 
-### Task 2: Implement `/second-brain:init` Instructions
+## Task 2: Implement `/second-brain:init` Instructions
 
 **Files:**
 
@@ -65,7 +65,7 @@ git commit -m "feat: implement /second-brain:init instructions" --trailer "ai.au
 
 ---
 
-### Task 3: Implement `/second-brain:capture` Instructions
+## Task 3: Implement `/second-brain:capture` Instructions
 
 **Files:**
 
@@ -98,7 +98,7 @@ git commit -m "feat: implement /second-brain:capture instructions" --trailer "ai
 
 ---
 
-### Task 4: Extension Metadata and Entry Point
+## Task 4: Extension Metadata and Entry Point
 
 **Files:**
 
@@ -125,7 +125,7 @@ git commit -m "chore: add extension entry point" --trailer "ai.author: Gemini CL
 
 ---
 
-### Task 5: Final Verification and Documentation
+## Task 5: Final Verification and Documentation
 
 **Files:**
 

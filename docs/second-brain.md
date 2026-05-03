@@ -238,7 +238,7 @@ As the methodology navigates the landscape of 2026, the architecture of external
 
 Nevertheless, the foundational premise of the Second Brain—the absolute necessity of establishing a trusted external repository to capture high-signal information and to drive creative expression aggressively—remains imperative for the modern professional. The methodology's enduring legacy will not be its specific folder structures or highlighting techniques, but rather its successful facilitation of a profound psychological paradigm shift: transitioning the knowledge worker from a passive, overwhelmed consumer of data into an active, empowered architect of their own intellectual capital.
 
-#### **Works cited**
+### **Works cited**
 
 1. Building a Second Brain Foundation, accessed May 2, 2026, [https://www.buildingasecondbrain.com/foundation](https://www.buildingasecondbrain.com/foundation)  
 2. Infosec Book Review: Building a Second Brain by Tiago Forte | by Katy Vonk | Medium, accessed May 2, 2026, [https://medium.com/@katyvonk/infosec-book-review-building-a-second-brain-by-tiago-forte-09a04e28d0fe](https://medium.com/@katyvonk/infosec-book-review-building-a-second-brain-by-tiago-forte-09a04e28d0fe)  

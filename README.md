@@ -10,6 +10,14 @@ This repository is distributed as:
 - **Claude Marketplace**
 - **Claude Plugin**
 
+### Installation
+
+To install this extension in your Gemini CLI environment, run:
+
+```bash
+gemini extensions install https://github.com/jalvarezsamayoa/second-brain
+```
+
 ## Skills
 
 ### `second-brain-skill`

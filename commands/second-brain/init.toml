@@ -1,0 +1,9 @@
+description = "Initialize the PARA directory structure for your Second Brain."
+prompt = """
+I am initializing a new Second Brain workspace using the PARA methodology (Projects, Areas, Resources, Archives).
+
+The initialization script output is:
+!{./skills/second-brain-skill/scripts/init.sh {{args}}}
+
+Please summarize the initialization results for the user and tell them what they can do next.
+"""
